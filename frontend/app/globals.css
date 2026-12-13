@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color: #191919;
+    background-color: #f7f7f5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background-color: #ebe5ff;
+    color: #191919;
+  }
+}
+
+.bg-studio-dots {
+  background-color: #f5f5f3;
+  background-image: radial-gradient(rgba(25, 25, 25, 0.075) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Custom subtle scrollbars matching SaaS workspace aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(25, 25, 25, 0.14);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(25, 25, 25, 0.28);
+}
