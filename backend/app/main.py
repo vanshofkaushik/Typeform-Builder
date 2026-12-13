@@ -40,6 +40,16 @@ app.include_router(forms.router)
 app.include_router(public.router)
 
 
+@app.get("/", tags=["health"])
+def root_info() -> dict:
+    return {
+        "service": "Typeform Builder API",
+        "status": "ok",
+        "docs": "/docs",
+        "health": "/api/health",
+    }
+
+
 @app.get("/api/health", tags=["health"])
 def health_check() -> dict:
     return {"status": "ok", "environment": settings.environment}
